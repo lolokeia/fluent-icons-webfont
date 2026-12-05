@@ -10,10 +10,10 @@ Place this code in `<head>` of your html:
 
 ```html
 <!-- Outline icons -->
-<link rel="stylesheet" href="https://lolokeia.github.io/fluent-icons-webfont/fluent-icons-outline.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lolokeia/fluent-icons-webfont@main/fluent-icons-outline.css">
 
 <!-- Filled icons-->
-<link rel="stylesheet" href="https://lolokeia.github.io/fluent-icons-webfont/fluent-icons-filled.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lolokeia/fluent-icons-webfont@main/fluent-icons-filled.css">
 ```
 
 ## Usage
